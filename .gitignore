@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+logs/*.jsonl
+
+# secrets: never commit
+.env
+
+# generated and binary: run `python src/mock_data.py` after cloning
+mock/suppliers.db
