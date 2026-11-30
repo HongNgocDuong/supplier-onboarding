@@ -22,4 +22,4 @@ DOCUMENT tax_certificate
 Bescheinigung in Steuersachen
 Finanzamt Freiburg
 Steuerpflichtiger: Krämer Dichtungstechnik GmbH
-USt-IdNr.: DE022279188
+USt-IdNr.: DE122279187

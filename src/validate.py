@@ -11,8 +11,9 @@ REQUIRED_FIELDS = ("company_name", "vat_id", "iban", "contact_email")
 
 
 # --------------------------------------------------------------------------
-# VAT ID (German USt-IdNr.): "DE" + 9 digits, the 9th digit is a check digit
-# (ISO 7064 MOD 11,10 over the first 8 digits)
+# VAT ID (German USt-IdNr.): "DE" + 9 digits, the first digit is not 0, and the
+# 9th digit is a check digit (ISO 7064 MOD 11,10 over the first 8 digits).
+# Same rules as python-stdnum's stdnum.de.vat.
 # --------------------------------------------------------------------------
 def normalise_id(value):
     """Uppercase and remove spaces: 'de 811 128 135' -> 'DE811128135'."""
@@ -39,6 +40,8 @@ def vat_problem(vat_id):
     v = normalise_id(vat_id)
     if not re.fullmatch(r"DE\d{9}", v):
         return f"{v!r} is not 'DE' plus 9 digits"
+    if v[2] == "0":
+        return f"{v!r} starts with 0 after 'DE', which German VAT IDs never do"
     expected = vat_check_digit(v[2:10])
     if expected != int(v[10]):
         return f"{v!r} has a wrong check digit (expected {expected})"

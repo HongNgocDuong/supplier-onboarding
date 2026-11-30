@@ -54,7 +54,7 @@ def test_spaces_and_case_are_ignored():
 
 
 def test_make_vat_always_passes():
-    for d8 in ["00000000", "12345678", "99999999", "20871356"]:
+    for d8 in ["10000000", "12345678", "99999999", "20871356"]:
         assert vat_ok(make_vat(d8))
 
 
@@ -149,3 +149,11 @@ def test_a_check_that_did_not_run_is_never_ok():
     assert decide([f("CHECK_NOT_RUN")]) == "flagged"
     assert decide([f("TEXT_CONVERSION_FAILED")]) == "flagged"
     assert decide([f("EVIDENCE_NOT_FOUND")]) == "flagged"
+
+
+def test_vat_leading_zero_is_invalid():
+    # python-stdnum rejects German VAT IDs whose first digit is 0
+    from validate import make_vat, vat_ok, vat_problem
+    v = make_vat("07924402")
+    assert not vat_ok(v)
+    assert "starts with 0" in vat_problem(v)
