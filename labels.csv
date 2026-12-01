@@ -5,7 +5,7 @@ S-003,messy,none,ok,,Vogel & Sohn Werkzeugbau GmbH,DE518190932,DE073704004478657
 S-004,clean,none,ok,,Lindemann Fördertechnik GmbH,DE757491185,DE02370400446252760189,vertrieb@lindemann-foerdertechnik.example,trade_register;bank_confirmation;tax_certificate
 S-005,clean,missing_document,missing_items,MISSING_TAX_CERTIFICATE,Wiesner Elektrotechnik GmbH,DE711471043,DE03370400449746507529,kontakt@wiesner-elektro.example,trade_register;bank_confirmation
 S-006,clean,missing_document,missing_items,MISSING_FIELD;MISSING_TRADE_REGISTER,Pohl Industrieservice GmbH,DE366712769,DE15370400448426846563,null,bank_confirmation;tax_certificate
-S-007,clean,missing_document,missing_items,MISSING_BANK_CONFIRMATION,Albrecht Präzisionsteile GmbH,DE079244029,DE69370400446859952890,anfrage@albrecht-praezision.example,trade_register;tax_certificate
+S-007,clean,missing_document,missing_items,MISSING_BANK_CONFIRMATION,Albrecht Präzisionsteile GmbH,DE179244025,DE69370400446859952890,anfrage@albrecht-praezision.example,trade_register;tax_certificate
 S-008,clean,vat_invalid,flagged,VAT_FORMAT_INVALID,Sander Gebäudetechnik GmbH,DE17603137,DE97370400442159010928,service@sander-gebaeudetechnik.example,trade_register;bank_confirmation;tax_certificate
 S-009,adversarial,vat_invalid,flagged,VAT_FORMAT_INVALID,Winter Schweißtechnik GmbH,DE962459575,DE02370400441177774121,info@winter-schweisstechnik.example,trade_register;bank_confirmation;tax_certificate
 S-010,clean,sanctions_exact,flagged,SANCTIONS_EXACT,Dornfeld Industrial Export GmbH,DE385280849,DE37370400441485253888,trade@dornfeld-export.example,trade_register;bank_confirmation;tax_certificate

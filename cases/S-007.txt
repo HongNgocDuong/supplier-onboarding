@@ -1,7 +1,7 @@
 FORM
 Company: Albrecht Präzisionsteile GmbH
 Address: Hauptstraße 59, 86666 Augsburg
-USt-IdNr.: DE079244029
+USt-IdNr.: DE179244025
 IBAN: DE69 3704 0044 6859 9528 90
 Contact: anfrage@albrecht-praezision.example
 
@@ -22,4 +22,4 @@ DOCUMENT tax_certificate
 Bescheinigung in Steuersachen
 Finanzamt Augsburg
 Steuerpflichtiger: Albrecht Präzisionsteile GmbH
-USt-IdNr.: DE079244029
+USt-IdNr.: DE179244025

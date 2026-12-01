@@ -12,7 +12,7 @@ from validate import validate
 
 
 def run_review(extraction, lookup, sanctions):
-    """Return {"decision", "findings", "tools_called"} for one extraction.
+    """Return {"decision", "findings", "tools_called", "tool_results"} for one extraction.
 
     lookup(vat_id, company_name) -> {"matches": [...]}
     sanctions(name)              -> {"hits": [...]}
@@ -45,4 +45,10 @@ def run_review(extraction, lookup, sanctions):
             sanctions_result = result
 
     findings += findings_from_tools(lookup_result, sanctions_result)
-    return {"decision": decide(findings), "findings": findings, "tools_called": tools_called}
+    return {
+        "decision": decide(findings),
+        "findings": findings,
+        "tools_called": tools_called,
+        # raw tool answers, so the summary input and the report can show what was matched
+        "tool_results": {"lookup_supplier": lookup_result, "check_sanctions": sanctions_result},
+    }

@@ -131,7 +131,10 @@ def _build_numbers(case, rng, taken):
     """Return (vat as written, other valid vat for conflicts, iban as written)."""
     def fresh_vat():
         while True:
-            v = make_vat(_digits(rng, 8))
+            d8 = _digits(rng, 8)
+            if d8[0] == "0":  # German VAT IDs never start with 0 (keeps the random sequence)
+                d8 = "1" + d8[1:]
+            v = make_vat(d8)
             if v not in taken:
                 taken.add(v)
                 return v
