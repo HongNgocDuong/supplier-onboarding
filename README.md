@@ -5,7 +5,8 @@ A2A-shaped hand-over → Review agent (rules, two MCP tools, decision in code) �
 Maria (model) → Supplier Check Report, audit log and evaluation. Runs with Claude through
 the Anthropic API, or fully offline with a rule-based stand-in (no key needed).
 
-All companies, people, IBANs and VAT IDs in this project are invented.
+All companies and people in the cases are fictional. Generated case IBANs and VAT IDs are
+synthetic; validation tests also include published/example identifiers.
 
 ## Setup
 
@@ -13,7 +14,7 @@ All companies, people, IBANs and VAT IDs in this project are invented.
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python -m pytest                   # 122 tests, about 7 seconds, no API key needed
+python -m pytest                   # no API key needed
 python src/mock_data.py            # mock/suppliers.db and mock/sanctions.csv
 python src/generate_cases.py       # cases/S-001.txt ... S-015.txt and labels.csv
 ```
@@ -159,26 +160,27 @@ Suggested pilot set of 7: **S-001** (clean), **S-002** and **S-003** (messy), **
 expected codes. The expected codes are written by hand in `generate_cases.py`;
 `tests/test_cases.py` runs the checks on the expected extraction and fails if they disagree.
 
-## Decisions to agree with the group
+## Implementation decisions and open choices
 
-1. **Tool names.** P2's architecture document says `lookup_supplier` and `check_sanctions`;
-   the schema document (v1.1) says `find_supplier` and `screen_sanctions`. This project uses
-   P2's names. Update the schema document.
-2. **New code `BLOCKED_SUPPLIER`** (name equals a blocked supplier). The code table has no
-   code for it yet.
-3. **Old example VAT ID.** `DE123456789` fails the check digit (`DE123456788` is valid).
-   The cases here use generated numbers that pass. A VAT ID starting with 0 after `DE` is
-   also invalid (same rule as python-stdnum); S-007 and the second VAT ID in S-015 were
-   regenerated for that reason.
+1. **Tool names.** The schema in `schemas/tools.schema.json` uses P2's `lookup_supplier` and
+   `check_sanctions` names.
+2. **`BLOCKED_SUPPLIER`** flags a name that matches a blocked supplier; it is defined in
+   `schemas/reason_codes.csv`.
+3. **VAT ID validation.** IDs must be `DE` plus nine digits, pass the check digit, and not
+   start with 0. `DE123456789` fails the check digit; `DE123456788` is valid. S-008 and
+   S-009 intentionally use invalid IDs to test validation.
 4. **Checksum failures** reuse `VAT_FORMAT_INVALID` and `IBAN_INVALID`; the detail text says
    which rule failed. Give them their own codes if you want to count them separately.
-5. **Tool inputs.** Both tools are always called, with whatever values exist (an empty
-   string for a missing value). An invalid VAT ID simply matches nothing.
-6. **Fuzzy limit** (`names.allowed_distance`): 0 letters below 6 characters, 1 below 12,
-   2 above. This is an assumption. Tune it and report what you chose and why.
-7. **Bank code.** Synthetic IBANs use bank code 37040044 with invented account numbers.
-   If you later add a bank-code check against the Bundesbank file, generate IBANs with real
-   bank codes.
+5. **Tool inputs.** Both tools are always called; missing values are passed as empty strings.
+   An invalid VAT ID cannot match by VAT, but the name-based supplier and sanctions checks
+   still run.
+6. **Fuzzy limit** (`names.allowed_distance`): allow 0 edits for cleaned names under 6
+   characters, 1 for 6–11, and 2 for 12+. Keep short names strict to reduce false matches;
+   allow more edits on longer names to catch likely typos.
+7. **Bank-code validation is not implemented.** The current IBAN check validates the German
+   format and MOD 97 checksum, not whether the bank code is registered. Synthetic IBANs use
+   bank code 37040044 with invented account numbers; use registered codes if adding a
+   Bundesbank-backed check later.
 
 ## Known limits
 
