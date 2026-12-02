@@ -100,7 +100,7 @@ src/
   review_core.py    rules + both tools + decision; failed tool -> CHECK_NOT_RUN
   seed_data.py      invented suppliers (one blocked) and sanctions entries
   mock_data.py      builds the SQLite database and the sanctions CSV
-  generate_cases.py builds the 15 test applications and labels.csv
+  generate_cases.py builds the 18 test applications and labels.csv
   llm.py            model access: AnthropicModel (Claude API), token counts, .env loader
   offline.py        OfflineModel: "rules" regex baseline and "oracle" (labels) stand-ins
   intake.py         Intake agent: prompt intake-v1, parse, normalise, schema check
