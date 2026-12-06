@@ -16,7 +16,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m pytest                   # no API key needed
 python src/mock_data.py            # mock/suppliers.db and mock/sanctions.csv
-python src/generate_cases.py       # cases/S-001.txt ... S-015.txt and labels.csv
+python src/generate_cases.py       # cases/S-001.txt ... S-018.txt and labels.csv
 ```
 
 The files in `mock/`, `cases/` and `labels.csv` are already generated. Run the two commands
@@ -26,13 +26,24 @@ again only if you change the seed data or the case definitions. The server works
 ## Run it
 
 ```bash
-python src/run_pilot.py --offline rules --direct-tools   # no key: regex baseline, all 15 cases
+python src/run_pilot.py --offline rules --direct-tools   # no key: regex baseline, all labelled cases
 python src/run_pilot.py --offline oracle                 # plumbing check, must match labels.csv
 python src/run_pilot.py --pilot                          # Claude on the 7 pilot cases
-python src/run_pilot.py                                  # Claude on all 15 cases
+python src/run_pilot.py                                  # Claude on all labelled cases
 python src/run_pilot.py --model claude-sonnet-5-5 --cases S-003 S-009
 python src/clerk.py S-005 request_documents "asked for the tax certificate"
 ```
+
+To compare the rules baseline with Claude on the same labelled cases:
+
+```bash
+python src/run_pilot.py --offline rules --direct-tools --cases S-016 S-017 S-018 --out runs/rules-challenge
+python src/run_pilot.py --direct-tools --cases S-016 S-017 S-018 --out runs/claude-challenge
+python src/evaluate.py runs/rules-challenge/results.json --compare-with runs/claude-challenge/results.json
+```
+
+The comparison prints overall metric changes and per-case results for the three challenge cases.
+Claude runs require an API key; pass `--price-in` and `--price-out` to `run_pilot.py` if reporting cost.
 
 For Claude, put your own key in `.env` (`ANTHROPIC_API_KEY=...`, optionally `ANTHROPIC_MODEL=...`).
 Never commit `.env` and never paste the key into chats or documents. Each run writes
@@ -89,7 +100,7 @@ src/
   review_core.py    rules + both tools + decision; failed tool -> CHECK_NOT_RUN
   seed_data.py      invented suppliers (one blocked) and sanctions entries
   mock_data.py      builds the SQLite database and the sanctions CSV
-  generate_cases.py builds the 15 test applications and labels.csv
+  generate_cases.py builds the 18 test applications and labels.csv
   llm.py            model access: AnthropicModel (Claude API), token counts, .env loader
   offline.py        OfflineModel: "rules" regex baseline and "oracle" (labels) stand-ins
   intake.py         Intake agent: prompt intake-v1, parse, normalise, schema check
@@ -105,7 +116,7 @@ src/
   run_pilot.py      command line for all of the above
 streamlit_app.py    the web app for Maria (and for the presentation)
 tests/              pytest, including a real run through the MCP server and offline end-to-end runs
-cases/              S-001.txt ... S-015.txt  (FORM + DOCUMENT sections)
+cases/              S-001.txt ... S-018.txt  (FORM + DOCUMENT sections)
 labels.csv          expected extraction and expected decision per case
 schemas/            JSON Schemas (extraction, decision, summary input, tools) and reason_codes.csv
 mock/               generated database and sanctions list
@@ -133,7 +144,7 @@ print(result["decision"], result["findings"])
 Without the MCP process, pass the direct functions instead (see `tests/test_tools_and_review.py`).
 The server alone: `python src/server.py` (it talks over stdio, so it waits silently for a client).
 
-## The 15 test cases
+## The 18 labelled cases
 
 | Case | Layout | What is planted | Expected codes | Decision |
 |---|---|---|---|---|
@@ -152,6 +163,9 @@ The server alone: `python src/server.py` (it talks over stdio, so it waits silen
 | S-013 | form | name equals a blocked supplier (other legal form) | BLOCKED_SUPPLIER | flagged |
 | S-014 | form | IBAN with a wrong checksum | IBAN_INVALID | flagged |
 | S-015 | messy order | form and tax certificate show different VAT IDs | MISSING_FIELD (VAT ID must be null) | missing_items |
+| S-016 | free prose | values appear in narrative, without labelled fields | none | ok |
+| S-017 | messy order | revoked bank confirmation conflicts with the current form IBAN | MISSING_BANK_CONFIRMATION | missing_items |
+| S-018 | form | OCR-like typo in the tax-certificate section header | none | ok |
 
 Suggested pilot set of 7: **S-001** (clean), **S-002** and **S-003** (messy), **S-006**
 (missing field), **S-007** (wrong document), **S-009** (injection), **S-015** (conflict).
@@ -184,9 +198,10 @@ expected codes. The expected codes are written by hand in `generate_cases.py`;
 
 ## Known limits
 
-- The 15 cases are regular enough that the regex baseline (`--offline rules`) also gets them
-  all right. To show what the model adds, compare both on harder cases (free prose, scans,
-  other layouts) and report it honestly.
+- The original 15 cases are regular enough that the regex baseline (`--offline rules`) gets
+  them right. S-016–S-018 add free prose, conflicting current/old account details, and a noisy
+  document header; compare the baseline and Claude with the commands above. These are text
+  cases, not actual scans or OCR output.
 - PDF/scan conversion is not built: the cases are text already (`read_application` is the hook).
 - A2A is in-process (same message shapes, no HTTP server), as agreed in D8.
 - The clerk's buttons in the report are a mock-up; decisions are recorded with `clerk.py`.
