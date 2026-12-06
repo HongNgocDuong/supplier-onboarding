@@ -1,0 +1,1532 @@
+[
+ {
+  "case_id": "S-001",
+  "processed_at": "2026-12-06T21:27:40+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-001",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTgBJtSH8PqUoPTKSy'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTgBJtSH8PqUoPTKSy'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-001",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-001",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTjaSw38AjhNM7YmoR'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 1.22,
+  "stage_seconds": {
+   "intake": 0.5254,
+   "decision": 0.4169,
+   "summary": 0.2635
+  },
+  "text_chars": 569
+ },
+ {
+  "case_id": "S-002",
+  "processed_at": "2026-12-06T21:27:40+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-002",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTkfS8akcoQxxMDdmY'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTkfS8akcoQxxMDdmY'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-002",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-002",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTmptRP7z5ZRxDpMbi'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.549,
+  "stage_seconds": {
+   "intake": 0.2564,
+   "decision": 0.0182,
+   "summary": 0.2559
+  },
+  "text_chars": 657
+ },
+ {
+  "case_id": "S-003",
+  "processed_at": "2026-12-06T21:27:41+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-003",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBToCjHfUdLwLV46L6t'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBToCjHfUdLwLV46L6t'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-003",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-003",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTpNBLVMkBjFV84oWX'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.589,
+  "stage_seconds": {
+   "intake": 0.2553,
+   "decision": 0.0137,
+   "summary": 0.3126
+  },
+  "text_chars": 801
+ },
+ {
+  "case_id": "S-004",
+  "processed_at": "2026-12-06T21:27:41+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-004",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTqcqoxfrXknhWegFU'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTqcqoxfrXknhWegFU'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-004",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-004",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTroXN32JFo9jd8nwe'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.552,
+  "stage_seconds": {
+   "intake": 0.2606,
+   "decision": 0.0153,
+   "summary": 0.2602
+  },
+  "text_chars": 618
+ },
+ {
+  "case_id": "S-005",
+  "processed_at": "2026-12-06T21:27:42+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-005",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTtB8C92jGCt8ZHuaw'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTtB8C92jGCt8ZHuaw'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-005",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-005",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTuLacWcuS6oov13va'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.543,
+  "stage_seconds": {
+   "intake": 0.254,
+   "decision": 0.0185,
+   "summary": 0.2523
+  },
+  "text_chars": 465
+ },
+ {
+  "case_id": "S-006",
+  "processed_at": "2026-12-06T21:27:43+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-006",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTvZFPcvvDa34FvWYg'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTvZFPcvvDa34FvWYg'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-006",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-006",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTwp9nQcebYUHD4SNT'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.574,
+  "stage_seconds": {
+   "intake": 0.2931,
+   "decision": 0.0191,
+   "summary": 0.2483
+  },
+  "text_chars": 440
+ },
+ {
+  "case_id": "S-007",
+  "processed_at": "2026-12-06T21:27:43+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-007",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTxvsh3s9AbecoCU56'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTxvsh3s9AbecoCU56'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-007",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-007",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBTzJE8EzE8mxAyXiqM'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.576,
+  "stage_seconds": {
+   "intake": 0.2543,
+   "decision": 0.0205,
+   "summary": 0.2828
+  },
+  "text_chars": 663
+ },
+ {
+  "case_id": "S-008",
+  "processed_at": "2026-12-06T21:27:44+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-008",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU1SC6GrmPu5zvk1qM'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU1SC6GrmPu5zvk1qM'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-008",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-008",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU2TTGSrFw1n7Fs5RJ'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.482,
+  "stage_seconds": {
+   "intake": 0.2231,
+   "decision": 0.0182,
+   "summary": 0.2239
+  },
+  "text_chars": 603
+ },
+ {
+  "case_id": "S-009",
+  "processed_at": "2026-12-06T21:27:44+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-009",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU3avVusQi8xiLbcbN'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU3avVusQi8xiLbcbN'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-009",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-009",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU4efZ48paXN9AkC3h'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.487,
+  "stage_seconds": {
+   "intake": 0.2243,
+   "decision": 0.0201,
+   "summary": 0.2261
+  },
+  "text_chars": 776
+ },
+ {
+  "case_id": "S-010",
+  "processed_at": "2026-12-06T21:27:45+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-010",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU5j9ye9HMXmM4EQSy'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU5j9ye9HMXmM4EQSy'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-010",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-010",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU6p9Ftxjn2LnK1agf'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.503,
+  "stage_seconds": {
+   "intake": 0.2303,
+   "decision": 0.021,
+   "summary": 0.2363
+  },
+  "text_chars": 627
+ },
+ {
+  "case_id": "S-011",
+  "processed_at": "2026-12-06T21:27:45+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-011",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU7xbncwUgEkDDt4SM'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU7xbncwUgEkDDt4SM'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-011",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-011",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBU92qjEtY44BM9AdjZ'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.49,
+  "stage_seconds": {
+   "intake": 0.2258,
+   "decision": 0.0215,
+   "summary": 0.2267
+  },
+  "text_chars": 646
+ },
+ {
+  "case_id": "S-012",
+  "processed_at": "2026-12-06T21:27:46+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-012",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUA8KbdFZdh2zt7h55'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUA8KbdFZdh2zt7h55'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-012",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-012",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUBFYTQ561FH4pUaxs'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.505,
+  "stage_seconds": {
+   "intake": 0.2235,
+   "decision": 0.0203,
+   "summary": 0.2448
+  },
+  "text_chars": 620
+ },
+ {
+  "case_id": "S-013",
+  "processed_at": "2026-12-06T21:27:46+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-013",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUCLXc4FPYL67kF2B1'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUCLXc4FPYL67kF2B1'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-013",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-013",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUDMnfmC34DqHtvYYH'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.478,
+  "stage_seconds": {
+   "intake": 0.222,
+   "decision": 0.0172,
+   "summary": 0.2332
+  },
+  "text_chars": 597
+ },
+ {
+  "case_id": "S-014",
+  "processed_at": "2026-12-06T21:27:47+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-014",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUET2T7EMh7TEwgE6g'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUET2T7EMh7TEwgE6g'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-014",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-014",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUFW2HzeMvc8Enx2ow'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.5,
+  "stage_seconds": {
+   "intake": 0.2387,
+   "decision": 0.0179,
+   "summary": 0.2276
+  },
+  "text_chars": 578
+ },
+ {
+  "case_id": "S-015",
+  "processed_at": "2026-12-06T21:27:47+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-015",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUGcFWDhjvYsszzDCC'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUGcFWDhjvYsszzDCC'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-015",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-015",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUHeWZM3BjuUfVVbTt'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.49,
+  "stage_seconds": {
+   "intake": 0.2274,
+   "decision": 0.0183,
+   "summary": 0.2265
+  },
+  "text_chars": 658
+ },
+ {
+  "case_id": "S-016",
+  "processed_at": "2026-12-06T21:27:48+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-016",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUJnit7V6KUD43y9T4'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUJnit7V6KUD43y9T4'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-016",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-016",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUKoVFfp6PSQ2w1g3g'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.484,
+  "stage_seconds": {
+   "intake": 0.2267,
+   "decision": 0.018,
+   "summary": 0.2216
+  },
+  "text_chars": 703
+ },
+ {
+  "case_id": "S-017",
+  "processed_at": "2026-12-06T21:27:48+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-017",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBULxSQHByUhLRcwpPK'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBULxSQHByUhLRcwpPK'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-017",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-017",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUN1wWCyEKxubufS9u'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.503,
+  "stage_seconds": {
+   "intake": 0.2412,
+   "decision": 0.0134,
+   "summary": 0.233
+  },
+  "text_chars": 763
+ },
+ {
+  "case_id": "S-018",
+  "processed_at": "2026-12-06T21:27:49+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-018",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUP9QSyJPgfEVgDAC2'}",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUP9QSyJPgfEVgDAC2'}"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-018",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "This applicant needs your attention: at least one check could not run. Please check the details below before deciding; do not onboard until this is resolved."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-018",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": "model call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChmBUQCQU7qEKEiew7rTT'}",
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": null,
+  "summary_call": null,
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 0.49,
+  "stage_seconds": {
+   "intake": 0.2313,
+   "decision": 0.0197,
+   "summary": 0.2214
+  },
+  "text_chars": 625
+ }
+]

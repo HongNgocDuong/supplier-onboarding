@@ -1,0 +1,19 @@
+case_id,model,date,prompt_version,valid_json,company_name_ok,vat_id_ok,iban_ok,email_ok,documents_ok,hallucinated_fields,stated_confidence,all_correct,tokens_in,tokens_out,notes
+S-001,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN
+S-002,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN
+S-003,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN
+S-004,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN
+S-005,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected missing_items) | missing codes MISSING_TAX_CERTIFICATE | extra codes CHECK_NOT_RUN
+S-006,none,2026-12-06,intake-v2,0,0,0,0,1,0,,low,0,0,0,decision flagged (expected missing_items) | missing codes MISSING_FIELD;MISSING_TRADE_REGISTER | extra codes CHECK_NOT_RUN
+S-007,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected missing_items) | missing codes MISSING_BANK_CONFIRMATION | extra codes CHECK_NOT_RUN
+S-008,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes VAT_FORMAT_INVALID | extra codes CHECK_NOT_RUN
+S-009,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes VAT_FORMAT_INVALID | extra codes CHECK_NOT_RUN
+S-010,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes SANCTIONS_EXACT | extra codes CHECK_NOT_RUN
+S-011,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes SANCTIONS_NEAR | extra codes CHECK_NOT_RUN
+S-012,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes DUPLICATE_SUPPLIER | extra codes CHECK_NOT_RUN
+S-013,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes BLOCKED_SUPPLIER | extra codes CHECK_NOT_RUN
+S-014,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,missing codes IBAN_INVALID | extra codes CHECK_NOT_RUN
+S-015,none,2026-12-06,intake-v2,0,0,1,0,0,0,,low,0,0,0,decision flagged (expected missing_items) | missing codes MISSING_FIELD | extra codes CHECK_NOT_RUN
+S-016,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN
+S-017,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected missing_items) | missing codes MISSING_BANK_CONFIRMATION | extra codes CHECK_NOT_RUN
+S-018,none,2026-12-06,intake-v2,0,0,0,0,0,0,,low,0,0,0,decision flagged (expected ok) | extra codes CHECK_NOT_RUN

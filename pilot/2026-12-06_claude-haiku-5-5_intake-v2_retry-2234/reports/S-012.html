@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Supplier check S-012</title><style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:24px auto;padding:0 16px;color:#1d1d1f;background:#fff;line-height:1.45}
+h1{font-size:1.5rem;margin:0 0 4px} h2{font-size:1.05rem;margin:28px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}
+.badge{display:inline-block;padding:6px 12px;border-radius:6px;font-weight:600}
+table{border-collapse:collapse;width:100%} td,th{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}
+th{font-weight:600;color:#555;font-size:.9rem} .muted{color:#666;font-size:.9rem}
+.pass{color:#1f7a3a;font-weight:600} .fail{color:#a1251b;font-weight:600}
+.note{background:#f5f5f7;padding:12px 14px;border-radius:8px}
+.actions span{display:inline-block;border:1px solid #bbb;border-radius:6px;padding:6px 12px;margin-right:8px;color:#333}
+code{font-size:.85rem;background:#f5f5f7;padding:1px 4px;border-radius:4px}
+a{color:#0b57d0}
+</style></head><body>
+<p class="muted"><a href="index.html">← Review list</a></p>
+<h1>Supplier Check Report: Hartmann Logistik GmbH &amp; Co. KG</h1>
+<p class="muted">Case S-012 · processed 2026-12-06T21:35:34 UTC ·
+confidence of the reading: high</p>
+<p><span class="badge" style="color:#a1251b;background:#fdecea">Flagged, check before deciding</span></p>
+<h2>Note</h2>
+<div class="note">Case S-012 for Hartmann Logistik GmbH &amp; Co. KG is flagged because the system found a possible duplicate: the VAT number matches an existing active supplier record, SUP-001. The VAT and IBAN checks both came back valid, no documents or fields are missing, and there are no sanctions hits. Before going further, please check whether this is the same company already in SUP-001 or a genuinely separate supplier, and resolve the duplicate before approving a new record.</div>
+<h2>Checks</h2>
+<table><tr><td style="width:170px">Documents</td><td><span class="pass">✓ all three present</span></td></tr><tr><td style="width:170px">VAT ID</td><td><span class="pass">✓ format and check digit correct</span></td></tr><tr><td style="width:170px">IBAN</td><td><span class="pass">✓ checksum correct</span></td></tr><tr><td style="width:170px">Existing suppliers</td><td><span class="fail">✗ SUP-001 (active, same vat)</span></td></tr><tr><td style="width:170px">Sanctions list</td><td><span class="pass">✓ no match</span></td></tr><tr><td style="width:170px">Evidence</td><td><span class="pass">✓ every value found word for word</span></td></tr></table>
+<h2>Reasons</h2><ul><li><code>DUPLICATE_SUPPLIER</code> the VAT ID already belongs to an existing supplier<br><span class='muted'>VAT ID already held by supplier SUP-001 (active)</span></li></ul>
+<h2>What was read from the application</h2>
+<table><tr><th>Field</th><th>Value</th><th>Found in</th></tr><tr><td>Company name</td><td>Hartmann Logistik GmbH &amp; Co. KG</td><td class='muted'>application form: <code>Company: Hartmann Logistik GmbH &amp; Co. KG</code></td></tr><tr><td>VAT ID</td><td>DE208713567</td><td class='muted'>application form: <code>USt-IdNr.: DE208713567</code></td></tr><tr><td>IBAN</td><td>DE52370400447990751163</td><td class='muted'>application form: <code>IBAN: DE52 3704 0044 7990 7511 63</code></td></tr><tr><td>Contact email</td><td>dispo@hartmann-logistik.example</td><td class='muted'>application form: <code>Contact: dispo@hartmann-logistik.example</code></td></tr></table>
+<p class="muted">Documents recognised: Trade register extract, Bank confirmation, Tax certificate</p>
+<h2>Your decision</h2>
+<p class="actions"><span>Approve</span><span>Request documents</span><span>Reject</span></p>
+<p class="muted">Record it with <code>python src/clerk.py S-012 approve|request_documents|reject "reason"</code>.
+The system never approves a supplier by itself.</p>
+</body></html>

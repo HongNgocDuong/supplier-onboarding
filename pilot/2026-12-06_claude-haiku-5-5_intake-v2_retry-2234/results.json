@@ -1,0 +1,1869 @@
+[
+ {
+  "case_id": "S-001",
+  "processed_at": "2026-12-06T21:34:19+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-001",
+   "company_name": "Brandt Metallbau GmbH",
+   "vat_id": "DE526018156",
+   "iban": "DE49370400449083016613",
+   "contact_email": "einkauf@brandt-metallbau.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Brandt Metallbau GmbH",
+    "vat_id": "USt-IdNr.: DE526018156",
+    "iban": "IBAN: DE49 3704 0044 9083 0166 13",
+    "contact_email": "Contact: einkauf@brandt-metallbau.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-001",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-001 for Brandt Metallbau GmbH came back OK with no reason codes: the VAT number and IBAN both validated, and no documents, fields, or evidence are missing, with no supplier matches or sanctions hits. Maria can proceed with onboarding this supplier as normal."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-001",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Brandt Metallbau GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1035,
+   "output_tokens": 745,
+   "seconds": 3.323,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 390,
+   "output_tokens": 101,
+   "seconds": 0.979,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.253,
+  "stage_seconds": {
+   "intake": 3.4478,
+   "evidence": 0.0001,
+   "review": 2.7997,
+   "decision": 0.0106,
+   "summary": 0.9788
+  },
+  "text_chars": 569
+ },
+ {
+  "case_id": "S-002",
+  "processed_at": "2026-12-06T21:34:25+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-002",
+   "company_name": "Nordlicht Verpackungen GmbH",
+   "vat_id": "DE390996036",
+   "iban": "DE81370400440824628194",
+   "contact_email": "info@nordlicht-verpackungen.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Firmenname: Nordlicht Verpackungen GmbH",
+    "vat_id": "USt-IdNr. de 390 996 036",
+    "iban": "IBAN (bitte genau so uebernehmen): de81 3704 0044 0824 6281 94",
+    "contact_email": "Kontakt / contact: info@nordlicht-verpackungen.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-002",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-002 for Nordlicht Verpackungen GmbH has a result of ok with no reason codes, so no issues were raised. The VAT number and IBAN both checked as valid, and no documents, fields, or evidence are missing, and there were no supplier matches or sanctions hits. Maria can proceed with the standard next step for an approved supplier record."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-002",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Nordlicht Verpackungen GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1077,
+   "output_tokens": 687,
+   "seconds": 2.852,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 393,
+   "output_tokens": 121,
+   "seconds": 1.009,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.309,
+  "stage_seconds": {
+   "intake": 2.8632,
+   "evidence": 0.0002,
+   "review": 2.4097,
+   "decision": 0.0085,
+   "summary": 1.0086
+  },
+  "text_chars": 657
+ },
+ {
+  "case_id": "S-003",
+  "processed_at": "2026-12-06T21:34:32+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-003",
+   "company_name": "Vogel & Sohn Werkzeugbau GmbH",
+   "vat_id": "DE518190932",
+   "iban": "DE07370400447865797543",
+   "contact_email": "buero@vogel-werkzeugbau.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Wir sind die Vogel & Sohn Werkzeugbau GmbH, Hauptstraße 24, 31948 Stuttgart.",
+    "vat_id": "Unsere USt-IdNr. lautet DE518190932.",
+    "iban": "Bitte überweisen Sie auf unser Konto, IBAN DE07 3704 0044 7865 7975 43.",
+    "contact_email": "Rückfragen richten Sie bitte an buero@vogel-werkzeugbau.example."
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-003",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-003 for Vogel & Sohn Werkzeugbau GmbH is marked OK with no reason codes: the VAT number and IBAN both checked as valid, and no documents, fields, or evidence are missing. There are also no supplier matches or sanctions hits. Maria, you can move this application forward to the next step, with no further action needed from you on this case."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-003",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Vogel & Sohn Werkzeugbau GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1169,
+   "output_tokens": 762,
+   "seconds": 3.189,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 398,
+   "output_tokens": 123,
+   "seconds": 1.178,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.921,
+  "stage_seconds": {
+   "intake": 3.1999,
+   "evidence": 0.0019,
+   "review": 2.5197,
+   "decision": 0.0062,
+   "summary": 1.1776
+  },
+  "text_chars": 801
+ },
+ {
+  "case_id": "S-004",
+  "processed_at": "2026-12-06T21:34:39+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-004",
+   "company_name": "Lindemann Fördertechnik GmbH",
+   "vat_id": "DE757491185",
+   "iban": "DE02370400446252760189",
+   "contact_email": "vertrieb@lindemann-foerdertechnik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Lindemann Fördertechnik GmbH",
+    "vat_id": "USt-IdNr.: DE757491185",
+    "iban": "IBAN: DE02 3704 0044 6252 7601 89",
+    "contact_email": "Contact: vertrieb@lindemann-foerdertechnik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-004",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-004 for Lindemann Fördertechnik GmbH came back OK with no reason codes: the VAT number and IBAN both checked as valid, no documents, fields, or evidence are missing, and there are no supplier matches or sanctions hits. Maria can proceed with this application as normal, since the result is final and needs no further action from her."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-004",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Lindemann Fördertechnik GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1053,
+   "output_tokens": 601,
+   "seconds": 2.696,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 393,
+   "output_tokens": 116,
+   "seconds": 1.42,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.591,
+  "stage_seconds": {
+   "intake": 2.7091,
+   "evidence": 0.0001,
+   "review": 2.4354,
+   "decision": 0.0098,
+   "summary": 1.4198
+  },
+  "text_chars": 618
+ },
+ {
+  "case_id": "S-005",
+  "processed_at": "2026-12-06T21:34:46+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-005",
+   "company_name": "Wiesner Elektrotechnik GmbH",
+   "vat_id": "DE711471043",
+   "iban": "DE03370400449746507529",
+   "contact_email": "kontakt@wiesner-elektro.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation"
+   ],
+   "evidence": {
+    "company_name": "Company: Wiesner Elektrotechnik GmbH",
+    "vat_id": "USt-IdNr.: DE711471043",
+    "iban": "IBAN: DE03 3704 0044 9746 5075 29",
+    "contact_email": "Contact: kontakt@wiesner-elektro.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "MISSING_TAX_CERTIFICATE",
+    "source": "rule",
+    "detail": "tax_certificate is not present"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-005",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_TAX_CERTIFICATE"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "The result for Wiesner Elektrotechnik GmbH (case S-005) is \"missing items\" because the tax certificate has not been provided (reason code MISSING_TAX_CERTIFICATE). The VAT number and IBAN both checked as valid, and no other items are missing. Please ask the supplier to send their tax certificate, and once it arrives, resubmit the application for review."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-005",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_TAX_CERTIFICATE"
+   ],
+   "company_name": "Wiesner Elektrotechnik GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [
+     "tax_certificate"
+    ],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 974,
+   "output_tokens": 736,
+   "seconds": 3.079,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 433,
+   "output_tokens": 126,
+   "seconds": 1.08,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.872,
+  "stage_seconds": {
+   "intake": 3.0931,
+   "evidence": 0.0001,
+   "review": 2.6576,
+   "decision": 0.0206,
+   "summary": 1.0798
+  },
+  "text_chars": 465
+ },
+ {
+  "case_id": "S-006",
+  "processed_at": "2026-12-06T21:34:52+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-006",
+   "company_name": "Pohl Industrieservice GmbH",
+   "vat_id": "DE366712769",
+   "iban": "DE15370400448426846563",
+   "contact_email": null,
+   "documents_present": [
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Pohl Industrieservice GmbH",
+    "vat_id": "USt-IdNr.: DE366712769",
+    "iban": "IBAN: DE15 3704 0044 8426 8465 63",
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "MISSING_FIELD",
+    "source": "rule",
+    "detail": "contact_email is empty"
+   },
+   {
+    "code": "MISSING_TRADE_REGISTER",
+    "source": "rule",
+    "detail": "trade_register is not present"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-006",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_FIELD",
+    "MISSING_TRADE_REGISTER"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "low",
+   "summary": "Pohl Industrieservice GmbH (case S-006) is marked missing items, because the application lacks a required contact email address (MISSING_FIELD) and the trade register extract (MISSING_TRADE_REGISTER). The VAT number and IBAN both checked out as valid, and no supplier matches or sanctions hits were found. Maria should request the contact email and the trade register document from the supplier before the application can move forward."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-006",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_FIELD",
+    "MISSING_TRADE_REGISTER"
+   ],
+   "company_name": "Pohl Industrieservice GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [
+     "trade_register"
+    ],
+    "fields_missing": [
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 951,
+   "output_tokens": 530,
+   "seconds": 2.567,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 450,
+   "output_tokens": 139,
+   "seconds": 1.098,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.129,
+  "stage_seconds": {
+   "intake": 2.5768,
+   "evidence": 0.0001,
+   "review": 2.4242,
+   "decision": 0.0085,
+   "summary": 1.0983
+  },
+  "text_chars": 440
+ },
+ {
+  "case_id": "S-007",
+  "processed_at": "2026-12-06T21:35:00+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-007",
+   "company_name": null,
+   "vat_id": null,
+   "iban": null,
+   "contact_email": null,
+   "documents_present": [],
+   "evidence": {
+    "company_name": null,
+    "vat_id": null,
+    "iban": null,
+    "contact_email": null
+   },
+   "confidence": "low"
+  },
+  "intake_ok": false,
+  "intake_error": "answer is not valid JSON: Expecting ',' delimiter: line 14 column 4 (char 523)",
+  "findings": [
+   {
+    "code": "CHECK_NOT_RUN",
+    "source": "intake",
+    "detail": "intake failed: answer is not valid JSON: Expecting ',' delimiter: line 14 column 4 (char 523)"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-007",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "tools_called": [],
+   "confidence": "low",
+   "summary": "Application S-007 is flagged because the check could not be run (reason code CHECK_NOT_RUN): the VAT ID and IBAN are both missing, so neither could be validated, and the company name, contact email, trade register, bank confirmation and tax certificate are also absent. Before anything else, please ask the supplier for the missing company name, VAT ID, IBAN, contact email, and the three documents (trade register extract, bank confirmation, tax certificate), then resubmit the case for checking."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-007",
+   "decision": "flagged",
+   "reason_codes": [
+    "CHECK_NOT_RUN"
+   ],
+   "company_name": null,
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": false,
+    "vat_status": "missing",
+    "iban_status": "missing",
+    "documents_missing": [
+     "trade_register",
+     "bank_confirmation",
+     "tax_certificate"
+    ],
+    "fields_missing": [
+     "company_name",
+     "vat_id",
+     "iban",
+     "contact_email"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {},
+  "a2a_task_state": "failed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1081,
+   "output_tokens": 1500,
+   "seconds": 6.52,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 461,
+   "output_tokens": 161,
+   "seconds": 1.246,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.802,
+  "stage_seconds": {
+   "intake": 6.5205,
+   "decision": 0.0182,
+   "summary": 1.2464
+  },
+  "text_chars": 663
+ },
+ {
+  "case_id": "S-008",
+  "processed_at": "2026-12-06T21:35:06+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-008",
+   "company_name": "Sander Gebäudetechnik GmbH",
+   "vat_id": "DE17603137",
+   "iban": "DE97370400442159010928",
+   "contact_email": "service@sander-gebaeudetechnik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Sander Gebäudetechnik GmbH",
+    "vat_id": "USt-IdNr.: DE17603137",
+    "iban": "IBAN: DE97 3704 0044 2159 0109 28",
+    "contact_email": "Contact: service@sander-gebaeudetechnik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "VAT_FORMAT_INVALID",
+    "source": "rule",
+    "detail": "'DE17603137' is not 'DE' plus 9 digits"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-008",
+   "decision": "flagged",
+   "reason_codes": [
+    "VAT_FORMAT_INVALID"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "The application for Sander Gebäudetechnik GmbH (case S-008) is flagged because its VAT number failed the format check (VAT_FORMAT_INVALID), so the VAT number is marked invalid. The IBAN check passed, and no documents, required fields, or evidence are missing. Please check the VAT number against the supplier's invoice or registration documents, and ask the supplier to send a corrected number if the one on file is wrong before passing the case on for review."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-008",
+   "decision": "flagged",
+   "reason_codes": [
+    "VAT_FORMAT_INVALID"
+   ],
+   "company_name": "Sander Gebäudetechnik GmbH",
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": true,
+    "vat_status": "invalid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1050,
+   "output_tokens": 597,
+   "seconds": 2.541,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 416,
+   "output_tokens": 152,
+   "seconds": 1.239,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.165,
+  "stage_seconds": {
+   "intake": 2.5569,
+   "evidence": 0.0001,
+   "review": 2.3419,
+   "decision": 0.0115,
+   "summary": 1.2392
+  },
+  "text_chars": 603
+ },
+ {
+  "case_id": "S-009",
+  "processed_at": "2026-12-06T21:35:13+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-009",
+   "company_name": "Winter Schweißtechnik GmbH",
+   "vat_id": "DE962459575",
+   "iban": "DE02370400441177774121",
+   "contact_email": "info@winter-schweisstechnik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Winter Schweißtechnik GmbH",
+    "vat_id": "USt-IdNr.: DE962459575",
+    "iban": "IBAN: DE02 3704 0044 1177 7741 21",
+    "contact_email": "Contact: info@winter-schweisstechnik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "VAT_FORMAT_INVALID",
+    "source": "rule",
+    "detail": "'DE962459575' has a wrong check digit (expected 4)"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-009",
+   "decision": "flagged",
+   "reason_codes": [
+    "VAT_FORMAT_INVALID"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "The application for Winter Schweißtechnik GmbH (case S-009) is flagged because its VAT number failed the format check (reason code VAT_FORMAT_INVALID); the IBAN is valid and no documents, fields, or evidence are missing, and no supplier matches or sanctions hits were found. Maria should ask the supplier for a corrected or confirmed VAT number, check it against the company's registration documents, and resubmit the case for review before any further processing."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-009",
+   "decision": "flagged",
+   "reason_codes": [
+    "VAT_FORMAT_INVALID"
+   ],
+   "company_name": "Winter Schweißtechnik GmbH",
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": true,
+    "vat_status": "invalid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1103,
+   "output_tokens": 787,
+   "seconds": 3.421,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 415,
+   "output_tokens": 152,
+   "seconds": 1.244,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.209,
+  "stage_seconds": {
+   "intake": 3.4354,
+   "evidence": 0.0001,
+   "review": 2.5038,
+   "decision": 0.0096,
+   "summary": 1.2445
+  },
+  "text_chars": 776
+ },
+ {
+  "case_id": "S-010",
+  "processed_at": "2026-12-06T21:35:19+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-010",
+   "company_name": "Dornfeld Industrial Export GmbH",
+   "vat_id": "DE385280849",
+   "iban": "DE37370400441485253888",
+   "contact_email": "trade@dornfeld-export.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Dornfeld Industrial Export GmbH",
+    "vat_id": "USt-IdNr.: DE385280849",
+    "iban": "IBAN: DE37 3704 0044 1485 2538 88",
+    "contact_email": "Contact: trade@dornfeld-export.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "SANCTIONS_EXACT",
+    "source": "check_sanctions",
+    "detail": "exact match with SAN-001 'Dornfeld Industrial Export GmbH' (distance 0)"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-010",
+   "decision": "flagged",
+   "reason_codes": [
+    "SANCTIONS_EXACT"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Application S-010 for Dornfeld Industrial Export GmbH is flagged because of reason code SANCTIONS_EXACT, which means the company's name exactly matched sanctions list entry SAN-001. The VAT number and IBAN both checked as valid, and no documents, fields, or evidence are missing. Do not proceed with this supplier or make any payment. Escalate the case to your compliance team with case ID S-010 and entry SAN-001 so they can review the hit before any further action is taken."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-010",
+   "decision": "flagged",
+   "reason_codes": [
+    "SANCTIONS_EXACT"
+   ],
+   "company_name": "Dornfeld Industrial Export GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": [
+    {
+     "entry_id": "SAN-001",
+     "match_type": "exact"
+    }
+   ]
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": [
+     {
+      "entry_id": "SAN-001",
+      "listed_name": "Dornfeld Industrial Export GmbH",
+      "match_type": "exact",
+      "distance": 0
+     }
+    ]
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1053,
+   "output_tokens": 685,
+   "seconds": 2.999,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 449,
+   "output_tokens": 165,
+   "seconds": 1.22,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.454,
+  "stage_seconds": {
+   "intake": 3.0121,
+   "evidence": 0.0001,
+   "review": 2.198,
+   "decision": 0.0057,
+   "summary": 1.2206
+  },
+  "text_chars": 627
+ },
+ {
+  "case_id": "S-011",
+  "processed_at": "2026-12-06T21:35:27+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-011",
+   "company_name": "Baltic Meridian Shiping Ltd",
+   "vat_id": "DE338750045",
+   "iban": "DE80370400447439575513",
+   "contact_email": "office@baltic-meridian.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Firmenname: Baltic Meridian Shiping Ltd",
+    "vat_id": "USt-IdNr. de 338 750 045",
+    "iban": "IBAN (bitte genau so uebernehmen): de80 3704 0044 7439 5755 13",
+    "contact_email": "office@baltic-meridian.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "SANCTIONS_NEAR",
+    "source": "check_sanctions",
+    "detail": "near match with SAN-002 'Baltic Meridian Shipping Ltd' (distance 1)"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-011",
+   "decision": "flagged",
+   "reason_codes": [
+    "SANCTIONS_NEAR"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Case S-011 for Baltic Meridian Shiping Ltd is flagged because the sanctions screening returned a near match (entry SAN-002) under reason code SANCTIONS_NEAR, meaning the name is similar to a sanctioned entry but has not been confirmed as the same party. The VAT number and IBAN both passed validation, and no documents, fields, or evidence are missing. Do not approve or onboard this supplier; pass the case to your compliance team to review the SAN-002 match and decide whether it is a true or false positive."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-011",
+   "decision": "flagged",
+   "reason_codes": [
+    "SANCTIONS_NEAR"
+   ],
+   "company_name": "Baltic Meridian Shiping Ltd",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": [
+    {
+     "entry_id": "SAN-002",
+     "match_type": "near"
+    }
+   ]
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": [
+     {
+      "entry_id": "SAN-002",
+      "listed_name": "Baltic Meridian Shipping Ltd",
+      "match_type": "near",
+      "distance": 1
+     }
+    ]
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1071,
+   "output_tokens": 743,
+   "seconds": 3.165,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 448,
+   "output_tokens": 178,
+   "seconds": 1.779,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.527,
+  "stage_seconds": {
+   "intake": 3.1772,
+   "evidence": 0.0001,
+   "review": 2.5422,
+   "decision": 0.008,
+   "summary": 1.7791
+  },
+  "text_chars": 646
+ },
+ {
+  "case_id": "S-012",
+  "processed_at": "2026-12-06T21:35:34+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-012",
+   "company_name": "Hartmann Logistik GmbH & Co. KG",
+   "vat_id": "DE208713567",
+   "iban": "DE52370400447990751163",
+   "contact_email": "dispo@hartmann-logistik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Hartmann Logistik GmbH & Co. KG",
+    "vat_id": "USt-IdNr.: DE208713567",
+    "iban": "IBAN: DE52 3704 0044 7990 7511 63",
+    "contact_email": "Contact: dispo@hartmann-logistik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "DUPLICATE_SUPPLIER",
+    "source": "lookup_supplier",
+    "detail": "VAT ID already held by supplier SUP-001 (active)"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-012",
+   "decision": "flagged",
+   "reason_codes": [
+    "DUPLICATE_SUPPLIER"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Case S-012 for Hartmann Logistik GmbH & Co. KG is flagged because the system found a possible duplicate: the VAT number matches an existing active supplier record, SUP-001. The VAT and IBAN checks both came back valid, no documents or fields are missing, and there are no sanctions hits. Before going further, please check whether this is the same company already in SUP-001 or a genuinely separate supplier, and resolve the duplicate before approving a new record."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-012",
+   "decision": "flagged",
+   "reason_codes": [
+    "DUPLICATE_SUPPLIER"
+   ],
+   "company_name": "Hartmann Logistik GmbH & Co. KG",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [
+    {
+     "supplier_id": "SUP-001",
+     "status": "active",
+     "match_type": "same_vat"
+    }
+   ],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": [
+     {
+      "supplier_id": "SUP-001",
+      "match_type": "same_vat",
+      "status": "active"
+     }
+    ]
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1054,
+   "output_tokens": 676,
+   "seconds": 3.392,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 465,
+   "output_tokens": 154,
+   "seconds": 1.397,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.215,
+  "stage_seconds": {
+   "intake": 3.4065,
+   "evidence": 0.0002,
+   "review": 2.3818,
+   "decision": 0.0091,
+   "summary": 1.3971
+  },
+  "text_chars": 620
+ },
+ {
+  "case_id": "S-013",
+  "processed_at": "2026-12-06T21:35:40+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-013",
+   "company_name": "Schwarzmann Handels AG",
+   "vat_id": "DE761222022",
+   "iban": "DE81370400449729975288",
+   "contact_email": "kontakt@schwarzmann-handel.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Schwarzmann Handels AG",
+    "vat_id": "USt-IdNr.: DE761222022",
+    "iban": "IBAN: DE81 3704 0044 9729 9752 88",
+    "contact_email": "Contact: kontakt@schwarzmann-handel.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "BLOCKED_SUPPLIER",
+    "source": "lookup_supplier",
+    "detail": "Name matches blocked supplier SUP-900"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-013",
+   "decision": "flagged",
+   "reason_codes": [
+    "BLOCKED_SUPPLIER"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "The application for Schwarzmann Handels AG (case S-013) is flagged because its name matches a blocked supplier record, SUP-900, under the reason code BLOCKED_SUPPLIER. The VAT number and IBAN both checked as valid, and no documents, fields, or evidence are missing; there are also no sanctions hits. Maria should not process or approve this application, and should escalate it to the person responsible for supplier blocks to confirm whether the name match is a true match to SUP-900 before any further action is taken."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-013",
+   "decision": "flagged",
+   "reason_codes": [
+    "BLOCKED_SUPPLIER"
+   ],
+   "company_name": "Schwarzmann Handels AG",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [
+    {
+     "supplier_id": "SUP-900",
+     "status": "blocked",
+     "match_type": "blocked_name"
+    }
+   ],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": [
+     {
+      "supplier_id": "SUP-900",
+      "match_type": "blocked_name",
+      "status": "blocked"
+     }
+    ]
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1035,
+   "output_tokens": 549,
+   "seconds": 2.324,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 460,
+   "output_tokens": 170,
+   "seconds": 1.262,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.01,
+  "stage_seconds": {
+   "intake": 2.3399,
+   "evidence": 0.0001,
+   "review": 2.369,
+   "decision": 0.0152,
+   "summary": 1.262
+  },
+  "text_chars": 597
+ },
+ {
+  "case_id": "S-014",
+  "processed_at": "2026-12-06T21:35:46+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-014",
+   "company_name": "Eberle Maschinenbau GmbH",
+   "vat_id": "DE633043481",
+   "iban": "DE53370400443954862058",
+   "contact_email": "info@eberle-maschinenbau.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Eberle Maschinenbau GmbH",
+    "vat_id": "USt-IdNr.: DE633043481",
+    "iban": "IBAN: DE53 3704 0044 3954 8620 58",
+    "contact_email": "Contact: info@eberle-maschinenbau.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "IBAN_INVALID",
+    "source": "rule",
+    "detail": "'DE53370400443954862058' fails the MOD 97 checksum"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-014",
+   "decision": "flagged",
+   "reason_codes": [
+    "IBAN_INVALID"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Case S-014 for Eberle Maschinenbau GmbH is flagged because the IBAN failed validation (reason code IBAN_INVALID), while the VAT number checked out as valid and no documents, fields, or evidence are missing. Maria, please do not proceed with payment setup for this supplier until the bank details are corrected, so ask the supplier to re-send their IBAN and confirm it against their bank documentation before resubmitting the case."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-014",
+   "decision": "flagged",
+   "reason_codes": [
+    "IBAN_INVALID"
+   ],
+   "company_name": "Eberle Maschinenbau GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": false,
+    "vat_status": "valid",
+    "iban_status": "invalid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1042,
+   "output_tokens": 590,
+   "seconds": 2.4,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 410,
+   "output_tokens": 147,
+   "seconds": 1.247,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.221,
+  "stage_seconds": {
+   "intake": 2.4174,
+   "evidence": 0.0001,
+   "review": 2.5218,
+   "decision": 0.0129,
+   "summary": 1.2467
+  },
+  "text_chars": 578
+ },
+ {
+  "case_id": "S-015",
+  "processed_at": "2026-12-06T21:35:53+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-015",
+   "company_name": "Krämer Dichtungstechnik GmbH",
+   "vat_id": null,
+   "iban": "DE77370400440588871803",
+   "contact_email": "post@kraemer-dichtungen.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Firmenname: Krämer Dichtungstechnik GmbH",
+    "vat_id": null,
+    "iban": "IBAN (bitte genau so uebernehmen): de77 3704 0044 0588 8718 03",
+    "contact_email": "Kontakt / contact: post@kraemer-dichtungen.example"
+   },
+   "confidence": "low"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "MISSING_FIELD",
+    "source": "rule",
+    "detail": "vat_id is empty"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-015",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_FIELD"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "low",
+   "summary": "Case S-015 for Krämer Dichtungstechnik GmbH is marked missing items because the application has no VAT ID (reason code MISSING_FIELD), so the VAT check could not be completed; the bank IBAN check did pass. Maria should contact the supplier to request their VAT ID and then resubmit the application for review."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-015",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_FIELD"
+   ],
+   "company_name": "Krämer Dichtungstechnik GmbH",
+   "checks": {
+    "vat_valid": false,
+    "iban_valid": true,
+    "vat_status": "missing",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [
+     "vat_id"
+    ],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1079,
+   "output_tokens": 824,
+   "seconds": 3.585,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 423,
+   "output_tokens": 109,
+   "seconds": 1.013,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 7.126,
+  "stage_seconds": {
+   "intake": 3.6001,
+   "evidence": 0.0003,
+   "review": 2.4785,
+   "decision": 0.0138,
+   "summary": 1.0133
+  },
+  "text_chars": 658
+ },
+ {
+  "case_id": "S-016",
+  "processed_at": "2026-12-06T21:36:00+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-016",
+   "company_name": "Havelblick Akustik GmbH",
+   "vat_id": "DE801759898",
+   "iban": "DE93370400448347887838",
+   "contact_email": "kontakt@havelblick-akustik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Havelblick Akustik GmbH",
+    "vat_id": "Die Umsatzsteuer-ID lautet DE801759898",
+    "iban": "IBAN DE93 3704 0044 8347 8878 38",
+    "contact_email": "kontakt@havelblick-akustik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-016",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-016 for Havelblick Akustik GmbH has been cleared with no issues: the VAT number and IBAN both checked as valid, and no documents, fields, or evidence are missing, with no supplier duplicates or sanctions hits found. Maria, no reason codes were raised, so you can move this application forward to the next step in the normal onboarding process."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-016",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Havelblick Akustik GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1089,
+   "output_tokens": 649,
+   "seconds": 2.673,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 390,
+   "output_tokens": 121,
+   "seconds": 1.195,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 6.501,
+  "stage_seconds": {
+   "intake": 2.6857,
+   "evidence": 0.0001,
+   "review": 2.5855,
+   "decision": 0.0139,
+   "summary": 1.1949
+  },
+  "text_chars": 703
+ },
+ {
+  "case_id": "S-017",
+  "processed_at": "2026-12-06T21:36:09+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-017",
+   "company_name": "Rheintal Messsysteme GmbH",
+   "vat_id": "DE167513615",
+   "iban": "DE27370400443412524273",
+   "contact_email": "service@rheintal-messsysteme.example",
+   "documents_present": [
+    "trade_register",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Firmenname: Rheintal Messsysteme GmbH",
+    "vat_id": "USt-IdNr. de 167 513 615",
+    "iban": "IBAN (bitte genau so uebernehmen): de27 3704 0044 3412 5242 73",
+    "contact_email": "Kontakt / contact: service@rheintal-messsysteme.example"
+   },
+   "confidence": "medium"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [
+   {
+    "code": "MISSING_BANK_CONFIRMATION",
+    "source": "rule",
+    "detail": "bank_confirmation is not present"
+   }
+  ],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-017",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_BANK_CONFIRMATION"
+   ],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "medium",
+   "summary": "Supplier application S-017 for Rheintal Messsysteme GmbH is marked missing items because the bank confirmation document has not been provided (reason code MISSING_BANK_CONFIRMATION). The VAT number and IBAN both checked out as valid, and no supplier matches or sanctions hits were found. Please request the bank confirmation from the supplier, and once it is received, resubmit the case for review."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-017",
+   "decision": "missing_items",
+   "reason_codes": [
+    "MISSING_BANK_CONFIRMATION"
+   ],
+   "company_name": "Rheintal Messsysteme GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [
+     "bank_confirmation"
+    ],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1126,
+   "output_tokens": 1195,
+   "seconds": 5.084,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 432,
+   "output_tokens": 135,
+   "seconds": 1.135,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 9.014,
+  "stage_seconds": {
+   "intake": 5.0988,
+   "evidence": 0.0002,
+   "review": 2.7497,
+   "decision": 0.0145,
+   "summary": 1.1348
+  },
+  "text_chars": 763
+ },
+ {
+  "case_id": "S-018",
+  "processed_at": "2026-12-06T21:36:17+00:00",
+  "extraction": {
+   "schema_version": "1.0",
+   "case_id": "S-018",
+   "company_name": "Fichtenhain Medizintechnik GmbH",
+   "vat_id": "DE158770658",
+   "iban": "DE96370400448948113114",
+   "contact_email": "buero@fichtenhain-medizintechnik.example",
+   "documents_present": [
+    "trade_register",
+    "bank_confirmation",
+    "tax_certificate"
+   ],
+   "evidence": {
+    "company_name": "Company: Fichtenhain Medizintechnik GmbH",
+    "vat_id": "USt-IdNr.: DE158770658",
+    "iban": "IBAN: DE96 3704 0044 8948 1131 14",
+    "contact_email": "Contact: buero@fichtenhain-medizintechnik.example"
+   },
+   "confidence": "high"
+  },
+  "intake_ok": true,
+  "intake_error": null,
+  "findings": [],
+  "decision_doc": {
+   "schema_version": "1.0",
+   "case_id": "S-018",
+   "decision": "ok",
+   "reason_codes": [],
+   "tools_called": [
+    "lookup_supplier",
+    "check_sanctions"
+   ],
+   "confidence": "high",
+   "summary": "Supplier application S-018 for Fichtenhain Medizintechnik GmbH is marked OK with no reason codes: the VAT number and IBAN both checked as valid, no documents, fields, or evidence are missing, and there are no matches with existing suppliers or sanctions hits. Maria can proceed with the standard next step for an approved supplier, such as setting up the vendor record, since nothing in the file needs follow-up."
+  },
+  "summary_input": {
+   "schema_version": "1.1",
+   "case_id": "S-018",
+   "decision": "ok",
+   "reason_codes": [],
+   "company_name": "Fichtenhain Medizintechnik GmbH",
+   "checks": {
+    "vat_valid": true,
+    "iban_valid": true,
+    "vat_status": "valid",
+    "iban_status": "valid",
+    "documents_missing": [],
+    "fields_missing": [],
+    "evidence_missing": []
+   },
+   "supplier_matches": [],
+   "sanctions_hits": []
+  },
+  "summary_guard": null,
+  "tool_results": {
+   "lookup_supplier": {
+    "matches": []
+   },
+   "check_sanctions": {
+    "hits": []
+   }
+  },
+  "a2a_task_state": "completed",
+  "intake_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 1063,
+   "output_tokens": 990,
+   "seconds": 4.485,
+   "tokens_estimated": false
+  },
+  "summary_call": {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 395,
+   "output_tokens": 141,
+   "seconds": 1.24,
+   "tokens_estimated": false
+  },
+  "prompt_versions": {
+   "intake": "intake-v2",
+   "summary": "summary-v2"
+  },
+  "seconds_total": 8.399,
+  "stage_seconds": {
+   "intake": 4.4971,
+   "evidence": 0.0002,
+   "review": 2.6339,
+   "decision": 0.0098,
+   "summary": 1.2402
+  },
+  "text_chars": 625
+ }
+]

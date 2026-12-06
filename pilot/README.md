@@ -27,8 +27,17 @@ or `.env` in this folder.
 
 | Date | Model | Cases | Decision accuracy | False OKs | Field accuracy | Tokens per case (in / out) |
 |---|---|---|---|---|---|---|
-| [6 Dec 2026](2026-12-06_claude-haiku-5-5_18-cases/) | claude-haiku-5-5 | 18 (all, incl. 3 challenge cases) | 18/18 | 0 of 12 | 98% | 1,402 / 828 |
+| [6 Dec 2026, intake-v2](2026-12-06_claude-haiku-5-5_intake-v2_retry-2234/) | claude-haiku-5-5 | 18 (all, incl. 3 challenge cases) | 17/18 | 0 of 12 | 94% | 1,484 / 908 |
+| [6 Dec 2026, intake-v1](2026-12-06_claude-haiku-5-5_18-cases/) | claude-haiku-5-5 | 18 (all, incl. 3 challenge cases) | 18/18 | 0 of 12 | 98% | 1,402 / 828 |
 | [3 Dec 2026](2026-12-03_claude-haiku-5-5/) | claude-haiku-5-5 | 9 (pilot 7 + S-005, S-010) | 9/9 | 0 of 6 | 100% | 1,398 / 843 |
+
+### 6 Dec 2026, Claude Haiku 5.5, intake-v2 rerun
+
+- **Accuracy:** 17/18 decisions correct; 0 false OKs (of 12 cases that must not pass), 0 evidence failures, 17/18 valid JSON; field accuracy 94%, exact reason codes 17/18.
+- **S-007:** the model returned malformed JSON. Intake safely produced `CHECK_NOT_RUN`, so this case was flagged rather than passed.
+- **S-017:** the revoked bank confirmation was excluded, producing the expected `MISSING_BANK_CONFIRMATION` reason.
+- **Tokens and time:** 26,726 input / 16,357 output tokens total (1,484 / 908 per case); 125.72 seconds total.
+- Files: `results.json`, `pilot_results.csv`, `evaluation.md`, `audit_log.jsonl`, and `reports/index.html`.
 
 ### 6 Dec 2026, Claude Haiku 5.5, all 18 cases
 
