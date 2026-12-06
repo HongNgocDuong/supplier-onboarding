@@ -30,7 +30,7 @@ python src/run_pilot.py --offline rules --direct-tools   # no key: regex baselin
 python src/run_pilot.py --offline oracle                 # plumbing check, must match labels.csv
 python src/run_pilot.py --pilot                          # Claude on the 7 pilot cases
 python src/run_pilot.py                                  # Claude on all labelled cases
-python src/run_pilot.py --model claude-sonnet-5-5 --cases S-003 S-009
+python src/run_pilot.py --model claude-haiku-5-5 --cases S-003 S-009
 python src/clerk.py S-005 request_documents "asked for the tax certificate"
 ```
 
