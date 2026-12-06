@@ -103,10 +103,10 @@ src/
   generate_cases.py builds the 18 test applications and labels.csv
   llm.py            model access: AnthropicModel (Claude API), token counts, .env loader
   offline.py        OfflineModel: "rules" regex baseline and "oracle" (labels) stand-ins
-  intake.py         Intake agent: prompt intake-v1, parse, normalise, schema check
+  intake.py         Intake agent: prompt intake-v2, parse, normalise, schema check
   evidence.py       every value must be backed by a word-for-word quote (EVIDENCE_NOT_FOUND)
   a2a_handoff.py    A2A v1.0-shaped Agent Card, Message, Task, Artifact (in-process, D8)
-  summary.py        summary_input built by code; prompt summary-v1; guard on the note
+  summary.py        summary_input built by code; prompt summary-v2; guard on the note
   pipeline.py       one case start to finish; every failure ends in "flagged"
   report.py         Supplier Check Report (HTML) per case and the review list
   audit.py          JSONL audit log without IBAN, email or quotes
@@ -206,6 +206,7 @@ expected codes. The expected codes are written by hand in `generate_cases.py`;
 - A2A is in-process (same message shapes, no HTTP server), as agreed in D8.
 - The clerk's buttons in the report are a mock-up; decisions are recorded with `clerk.py`.
 - Name matching limits and the sanctions list are invented; never use this on real people.
+- `intake-v2` rejects revoked, expired or obsolete bank confirmations and does not reuse their IBANs as current account values.
 - In the Streamlit app the audit log is a temporary file: on Community Cloud it is lost when the
   app restarts or sleeps. Download it from the Audit log tab before relying on it. The command
   line writes durable logs to `logs/`.
